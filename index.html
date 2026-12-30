@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IELTS Speaking Practice – Mindset Foundation</title>
+<style>
+:root{--main:#1f5f8b;--soft:#eaf3f9;--ok:#1d7a46;--bad:#b3362c;--line:#d8e1e8}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f5f7f9;color:#1d2730}
+header{background:var(--main);color:#fff;padding:22px 16px;text-align:center}
+header h1{margin:0;font-size:1.45rem}header p{margin:6px 0 0;opacity:.9}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:10px 12px}
+nav button{white-space:nowrap}
+main{max-width:760px;margin:0 auto;padding:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px}
+h2{margin:0 0 4px;font-size:1.25rem}h3{font-size:1.02rem;margin:22px 0 8px;color:var(--main)}
+.tag{font-size:.78rem;font-weight:700;color:var(--main);text-transform:uppercase}
+.vi{color:#5b6b78;margin:0 0 8px}
+button{font:inherit;cursor:pointer;border:1px solid var(--main);background:#fff;color:var(--main);border-radius:999px;padding:6px 14px}
+button.primary,nav button.active{background:var(--main);color:#fff}
+button:disabled{opacity:.45;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.match{display:grid;grid-template-columns:1fr 1.2fr;gap:8px;align-items:center}
+select,input,textarea{font:inherit;border:1px solid #b8c6d1;border-radius:8px;padding:6px 8px;background:#fff;color:inherit}
+select{width:100%;min-width:0}
+input.blank{width:11em;max-width:100%;margin:2px}
+.ok{border-color:var(--ok)!important;background:#e8f6ee!important}
+.bad{border-color:var(--bad)!important;background:#fdeceb!important}
+.bank{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.bank span{background:var(--soft);border-radius:6px;padding:2px 9px}
+.score{font-weight:700}
+details{border:1px solid var(--line);border-radius:10px;margin-top:8px;padding:0 12px}
+summary{cursor:pointer;padding:10px 0;font-weight:600}
+details>*:last-child{margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+td{border-top:1px solid var(--line);padding:6px 4px;vertical-align:top}
+td small{color:#6b7a86;display:block}
+.sample{background:var(--soft);border-radius:8px;padding:10px 12px;white-space:pre-line}
+.text{white-space:pre-line;line-height:2.3}
+textarea{width:100%;min-height:130px;resize:vertical}
+audio{width:100%;margin-top:10px}
+a.dl{color:var(--main)}
+.pager{display:flex;justify-content:space-between;margin-bottom:30px}
+@media(max-width:520px){.match{grid-template-columns:1fr}.match b{margin-top:8px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>IELTS Speaking Practice</h1>
+  <p>Mindset Foundation · Từ vựng – Bài tập – Câu trả lời mẫu</p>
+</header>
+<nav id="nav"></nav>
+<main id="app"></main>
+<script>
+/* ===== DÁN LINK WEB APP CỦA GOOGLE APPS SCRIPT VÀO GIỮA HAI DẤU NHÁY ===== */
+const SHEET_URL='';
+const DATA=[{"id": "q1", "part": 1, "topic": "Family", "en": "Do you come from a large family?", "vi": "Bạn có xuất thân từ một gia đình đông người không?", "groups": [{"title": "", "words": [["a small family", "noun phrase", "một gia đình nhỏ"], ["a large family", "noun phrase", "một gia đình đông người"], ["family members", "noun phrase", "các thành viên trong gia đình"], ["parents", "noun", "bố mẹ"], ["siblings", "noun", "anh chị em ruột"], ["an only child", "noun phrase", "con một"], ["live together", "verb phrase", "sống cùng nhau"], ["get along well", "verb phrase", "hòa thuận, có mối quan hệ tốt"]]}], "samples": [["Gia đình nhỏ", "No, I don't. I come from a [small family] with four members: my [parents], my younger brother and me. We [live together] and [get along well]."], ["Gia đình đông người", "Yes, I do. I have a large family with many family members, including my grandparents, parents and cousins. I really enjoy spending time with them."]], "frames": ["No, I don't. I come from a small family with ... members.", "Yes, I do. I have a large family, including ...", "We live together and ..."], "cue": null, "outline": null, "linkers": null}, {"id": "q2", "part": 1, "topic": "Family", "en": "Is there anything you usually do together with your family?", "vi": "Có hoạt động nào bạn thường làm cùng gia đình không?", "groups": [{"title": "", "words": [["have meals together", "verb phrase", "ăn cùng nhau"], ["watch TV", "verb phrase", "xem TV"], ["go shopping", "verb phrase", "đi mua sắm"], ["go out for dinner", "verb phrase", "ra ngoài ăn tối"], ["do housework", "verb phrase", "làm việc nhà"], ["cook meals", "verb phrase", "nấu ăn"], ["at weekends", "adverbial phrase", "vào cuối tuần"], ["spend time together", "verb phrase", "dành thời gian bên nhau"], ["talk about our day", "verb phrase", "kể về một ngày của mình"], ["relax together", "verb phrase", "thư giãn cùng nhau"]]}], "samples": [["", "Yes, we do. We usually [have meals together] and [watch TV] in the evening. [At weekends], we sometimes go shopping or [go out for dinner]. I think it's a good way to [spend time together]."]], "frames": ["Yes, we do. We usually ... in the evening.", "At weekends, we sometimes ...", "I think it's a good way to ..."], "cue": null, "outline": null, "linkers": null}, {"id": "q3", "part": 1, "topic": "Family", "en": "How often do you see your grandparents?", "vi": "Bạn gặp ông bà thường xuyên như thế nào?", "groups": [{"title": "", "words": [["grandparents", "noun", "ông bà"], ["once a week", "adverbial phrase", "một lần mỗi tuần"], ["twice a month", "adverbial phrase", "hai lần mỗi tháng"], ["every weekend", "adverbial phrase", "mỗi cuối tuần"], ["during holidays", "prepositional phrase", "trong các kỳ nghỉ"], ["live nearby", "verb phrase", "sống gần đó"], ["live far away", "verb phrase", "sống xa"], ["visit someone", "verb", "thăm ai đó"], ["talk to someone", "verb phrase", "nói chuyện với ai"], ["miss someone", "verb", "nhớ ai đó"]]}], "samples": [["Gặp thường xuyên", "I see my [grandparents] once or twice a week because they [live near] my house. I usually [visit] them at weekends and have dinner with them."], ["Ít gặp", "I don't see my grandparents very often because they [live far away]. I usually visit them [during holidays]. I really [miss] them."]], "frames": ["I see my grandparents ... because they live near my house.", "I don't see them very often because ...", "I usually visit them ..."], "cue": null, "outline": null, "linkers": null}, {"id": "q4", "part": 1, "topic": "Hometown", "en": "Can you describe the town where you grew up?", "vi": "Bạn có thể miêu tả thị trấn/thành phố nơi bạn lớn lên không?", "groups": [{"title": "", "words": [["hometown", "noun", "quê hương"], ["grow up", "verb phrase", "lớn lên"], ["a small town", "noun phrase", "một thị trấn nhỏ"], ["a big city", "noun phrase", "một thành phố lớn"], ["a peaceful place", "noun phrase", "một nơi yên bình"], ["a busy city", "noun phrase", "một thành phố nhộn nhịp"], ["friendly people", "noun phrase", "người dân thân thiện"], ["beautiful scenery", "noun phrase", "phong cảnh đẹp"], ["fresh air", "noun phrase", "không khí trong lành"], ["modern buildings", "noun phrase", "những tòa nhà hiện đại"], ["be famous for", "verb phrase", "nổi tiếng về"], ["be located in", "verb phrase", "nằm ở"]]}], "samples": [["Thị trấn nhỏ", "I [grew up] in a [small town] in Vietnam. It is a [peaceful place] with [friendly people] and [beautiful scenery]. There are not many modern buildings, but I really like living there because it is quiet and comfortable."], ["Thành phố lớn", "I grew up in a big city. It is quite busy and crowded, with many shops, restaurants and tall buildings. However, it is a convenient place to live because there are many things to do."]], "frames": ["I grew up in ... in Vietnam.", "It is a ... with ...", "I like living there because ..."], "cue": null, "outline": null, "linkers": null}, {"id": "q5", "part": 1, "topic": "Hometown", "en": "What places of interest are there in your hometown? Where are they?", "vi": "Có những địa điểm tham quan nào ở quê bạn? Chúng nằm ở đâu?", "groups": [{"title": "", "words": [["tourist attractions", "noun phrase", "các địa điểm du lịch"], ["places of interest", "noun phrase", "các địa điểm thú vị"], ["a beach", "noun", "bãi biển"], ["a park", "noun", "công viên"], ["a museum", "noun", "bảo tàng"], ["a shopping mall", "noun phrase", "trung tâm thương mại"], ["a historical site", "noun phrase", "di tích lịch sử"], ["a local market", "noun phrase", "chợ địa phương"], ["in the city centre", "prepositional phrase", "ở trung tâm thành phố"], ["near the beach", "prepositional phrase", "gần bãi biển"], ["in the north of the city", "prepositional phrase", "ở phía bắc thành phố"], ["attract tourists", "verb phrase", "thu hút khách du lịch"]]}], "samples": [["", "There are several interesting places in my [hometown]. For example, there is a beautiful [beach] [near] the city centre and a large [park] in the west of the city. Many people visit these places at weekends to [relax] and enjoy themselves."]], "frames": ["There are several interesting places in my hometown.", "For example, there is a ... near / in ...", "Many people visit these places to ..."], "cue": null, "outline": null, "linkers": null}, {"id": "q6", "part": 1, "topic": "Hometown", "en": "Is it a good place for young people? Why?", "vi": "Đó có phải là một nơi tốt dành cho người trẻ không? Tại sao?", "groups": [{"title": "", "words": [["good job opportunities", "noun phrase", "cơ hội việc làm tốt"], ["entertainment facilities", "noun phrase", "các cơ sở giải trí"], ["shopping centres", "noun phrase", "trung tâm mua sắm"], ["sports centres", "noun phrase", "trung tâm thể thao"], ["educational opportunities", "noun phrase", "cơ hội giáo dục"], ["affordable prices", "noun phrase", "giá cả phải chăng"], ["make new friends", "verb phrase", "kết bạn mới"], ["have fun", "verb phrase", "vui chơi"], ["develop new skills", "verb phrase", "phát triển kỹ năng mới"], ["be convenient for", "verb phrase", "thuận tiện cho"], ["lack something", "verb phrase", "thiếu điều gì đó"]]}], "samples": [["Có", "Yes, I think so. There are many places for young people, such as [shopping centres], cafes and [sports centres]. They can meet their friends, [have fun] and [learn] new things."], ["Không hoàn toàn", "Not really. My hometown is quite [quiet], and there are not many entertainment places for young people. However, it is a good place to relax and enjoy a [peaceful] life."]], "frames": ["Yes, I think so. There are many places for young people, such as ...", "Not really. My hometown is quite ...", "However, it is a good place to ..."], "cue": null, "outline": null, "linkers": null}, {"id": "q7", "part": 1, "topic": "Hometown", "en": "Where do young people in your town meet their friends?", "vi": "Người trẻ ở thị trấn/thành phố của bạn thường gặp bạn bè ở đâu?", "groups": [{"title": "", "words": [["coffee shops", "noun phrase", "quán cà phê"], ["shopping malls", "noun phrase", "trung tâm thương mại"], ["cinemas", "noun", "rạp chiếu phim"], ["parks", "noun", "công viên"], ["restaurants", "noun", "nhà hàng"], ["sports centres", "noun phrase", "trung tâm thể thao"], ["hang out with friends", "verb phrase", "đi chơi với bạn bè"], ["have a chat", "verb phrase", "trò chuyện"], ["grab a drink", "verb phrase", "đi uống nước"], ["play sports", "verb phrase", "chơi thể thao"], ["in their free time", "prepositional phrase", "trong thời gian rảnh"]]}], "samples": [["", "Young people in my town usually meet their friends at [coffee shops] and [shopping malls]. They often [have a drink], talk and [take photos] together. Some people also go to parks to [play sports]."]], "frames": ["Young people in my town usually meet their friends at ...", "They often ... together.", "Some people also go to ... to ..."], "cue": null, "outline": null, "linkers": null}, {"id": "p1", "part": 2, "topic": "Cue card 1", "en": "Describe a trip you would like to make again", "vi": "Miêu tả một chuyến đi bạn muốn đi lại lần nữa", "groups": [{"title": "Where you went – Bạn đã đi đâu?", "words": [["go on a trip", "verb phrase", "đi du lịch"], ["go on holiday", "verb phrase", "đi nghỉ dưỡng"], ["visit a place", "verb phrase", "thăm một địa điểm"], ["a beautiful city", "noun phrase", "một thành phố xinh đẹp"], ["a famous tourist destination", "noun phrase", "một điểm du lịch nổi tiếng"], ["a peaceful town", "noun phrase", "một thị trấn yên bình"], ["in the north/south of Vietnam", "prepositional phrase", "ở miền Bắc/Nam Việt Nam"], ["last summer", "adverbial phrase", "mùa hè năm ngoái"], ["a few months ago", "adverbial phrase", "vài tháng trước"]]}, {"title": "What you did there – Bạn đã làm gì?", "words": [["go sightseeing", "verb phrase", "đi tham quan"], ["visit famous places", "verb phrase", "thăm các địa điểm nổi tiếng"], ["try local food", "verb phrase", "thử đồ ăn địa phương"], ["take photos", "verb phrase", "chụp ảnh"], ["go swimming", "verb phrase", "đi bơi"], ["go shopping", "verb phrase", "đi mua sắm"], ["enjoy the beautiful scenery", "verb phrase", "ngắm cảnh đẹp"], ["walk around the city", "verb phrase", "đi dạo quanh thành phố"], ["buy souvenirs", "verb phrase", "mua quà lưu niệm"], ["relax on the beach", "verb phrase", "thư giãn trên bãi biển"]]}, {"title": "Who you went with – Bạn đi cùng ai?", "words": [["go with my family", "verb phrase", "đi cùng gia đình"], ["go with my friends", "verb phrase", "đi cùng bạn bè"], ["go with my parents", "verb phrase", "đi cùng bố mẹ"], ["go with my classmates", "verb phrase", "đi cùng bạn cùng lớp"], ["spend time with someone", "verb phrase", "dành thời gian với ai"], ["have a good time", "verb phrase", "có khoảng thời gian vui vẻ"], ["have fun together", "verb phrase", "cùng nhau vui chơi"], ["make memories", "verb phrase", "tạo nên những kỷ niệm"]]}, {"title": "Why – Tại sao muốn đi lại?", "words": [["have a great time", "verb phrase", "có khoảng thời gian tuyệt vời"], ["beautiful scenery", "noun phrase", "phong cảnh đẹp"], ["delicious food", "noun phrase", "đồ ăn ngon"], ["friendly people", "noun phrase", "người dân thân thiện"], ["feel relaxed", "verb phrase", "cảm thấy thư giãn"], ["escape from daily life", "verb phrase", "thoát khỏi cuộc sống thường ngày"], ["unforgettable memories", "noun phrase", "những kỷ niệm khó quên"], ["spend more time there", "verb phrase", "dành thêm thời gian ở đó"], ["discover new places", "verb phrase", "khám phá những địa điểm mới"], ["travel again", "verb phrase", "đi du lịch lần nữa"]]}], "samples": [["Da Lat", "I would like to talk about a trip to Da Lat that I would like to make again.\n\nI [went] to Da Lat last summer with my family. We [travelled] there by car and [stayed] for three days.\n\nDuring the trip, we [visited] many beautiful places, such as flower gardens and lakes. We also [tried] some local food and [took] a lot of photos. In the evening, we [walked] around the city and went shopping at the night market.\n\nI went there with my parents and my younger brother. We [had] a great time together because we could relax and enjoy our holiday.\n\nI would like to make this trip again because Da Lat is a beautiful and peaceful city. The weather [was] cool, the food was delicious, and the people were friendly. I really [enjoyed] the trip, and I want to create more happy memories with my family.\n\nThat is why I would love to visit Da Lat again."]], "frames": ["I went to ... with ... — Tôi đã đi ... cùng với ...", "I went there by ... — Tôi đến đó bằng ...", "We stayed there for ... days. — Chúng tôi ở đó ... ngày.", "The best thing about the trip was ... — Điều tuyệt vời nhất của chuyến đi là ...", "My favourite activity was ... — Hoạt động yêu thích của tôi là ...", "I really enjoyed ... because ... — Tôi thực sự thích ... bởi vì ...", "I would like to visit this place again because ... — Tôi muốn đến nơi này lần nữa bởi vì ..."], "cue": ["Where you went", "What you did there", "Who you went there with", "Why you would like to make the trip again"], "outline": [["Introduction", "phần mở đầu", "Giới thiệu chuyến đi: Da Lat"], ["Where", "địa điểm", "Đi Đà Lạt vào mùa hè năm ngoái"], ["What", "hoạt động", "Thăm vườn hoa, hồ, ăn đồ địa phương, đi chợ đêm"], ["Who", "người đi cùng", "Đi cùng bố mẹ và em trai"], ["Why", "lý do", "Thành phố đẹp, thời tiết mát mẻ, đồ ăn ngon"], ["Conclusion", "phần kết", "Muốn quay lại để có thêm kỷ niệm"]], "linkers": "Last summer · During the trip · Also · In the evening · Because · That is why"}, {"id": "p2", "part": 2, "topic": "Cue card 2", "en": "Describe a time when you learnt something new", "vi": "Miêu tả một lần bạn học được điều gì đó mới", "groups": [{"title": "What you learnt – Bạn học gì?", "words": [["learn something new", "verb phrase", "học điều gì đó mới"], ["learn English", "verb phrase", "học tiếng Anh"], ["learn how to cook", "verb phrase", "học cách nấu ăn"], ["learn how to swim", "verb phrase", "học cách bơi"], ["learn to ride a bike", "verb phrase", "học đi xe đạp"], ["play the guitar", "verb phrase", "chơi đàn guitar"], ["use a computer", "verb phrase", "sử dụng máy tính"], ["a new skill", "noun phrase", "một kỹ năng mới"], ["a foreign language", "noun phrase", "một ngoại ngữ"], ["basic cooking skills", "noun phrase", "những kỹ năng nấu ăn cơ bản"]]}, {"title": "How you learnt it – Học bằng cách nào?", "words": [["learn from someone", "verb phrase", "học từ ai đó"], ["learn by myself", "verb phrase", "tự học"], ["take a course", "verb phrase", "tham gia một khóa học"], ["watch online videos", "verb phrase", "xem video trực tuyến"], ["practise every day", "verb phrase", "luyện tập mỗi ngày"], ["ask someone for help", "verb phrase", "nhờ ai đó giúp đỡ"], ["follow instructions", "verb phrase", "làm theo hướng dẫn"], ["read books", "verb phrase", "đọc sách"], ["use the Internet", "verb phrase", "sử dụng Internet"], ["spend time practising", "verb phrase", "dành thời gian luyện tập"]]}, {"title": "The result – Kết quả ra sao?", "words": [["improve my skills", "verb phrase", "cải thiện kỹ năng"], ["become better at something", "verb phrase", "trở nên giỏi hơn ở việc gì"], ["make progress", "verb phrase", "có tiến bộ"], ["become more confident", "verb phrase", "trở nên tự tin hơn"], ["do something successfully", "verb phrase", "làm việc gì thành công"], ["achieve my goal", "verb phrase", "đạt được mục tiêu"], ["make some mistakes", "verb phrase", "mắc một số lỗi"], ["learn from mistakes", "verb phrase", "học hỏi từ những sai lầm"], ["feel proud of myself", "verb phrase", "cảm thấy tự hào về bản thân"]]}, {"title": "How you felt – Bạn cảm thấy thế nào?", "words": [["excited", "adjective", "hào hứng"], ["happy", "adjective", "vui vẻ"], ["nervous", "adjective", "lo lắng"], ["interested", "adjective", "hứng thú"], ["surprised", "adjective", "ngạc nhiên"], ["confident", "adjective", "tự tin"], ["proud", "adjective", "tự hào"], ["challenging", "adjective", "đầy thử thách"], ["enjoyable", "adjective", "thú vị"], ["useful", "adjective", "hữu ích"]]}], "samples": [["Learning to cook", "I would like to talk about a time when I learnt how to cook.\n\nI [learnt] how to cook fried rice about two years ago. At that time, I [wanted] to help my mother with the housework.\n\nFirst, my mother [showed] me how to prepare the ingredients and cook the rice. Then, I [watched] her carefully and [followed] her instructions. After that, I [tried] to cook it by myself. I [practised] several times at home.\n\nAt first, my fried rice was not very good, but I did not [give up]. After a few weeks, I [could] cook a delicious meal for my family.\n\nI [felt] very happy and proud of myself because I learnt a useful skill. I also enjoyed cooking with my mother. I think learning something new is important because it helps us become better and more confident.\n\nThat was a great experience for me."]], "frames": ["I would like to talk about ... — Tôi muốn nói về ...", "I learnt how to ... — Tôi đã học cách ...", "I learnt it when I was ... — Tôi học điều đó khi tôi ...", "I learnt it from my ... — Tôi học điều đó từ ...", "At first, I found it difficult to ... — Ban đầu, tôi thấy khó để ...", "I practised ... every day. — Tôi luyện tập ... mỗi ngày.", "After a few weeks, I could ... — Sau vài tuần, tôi đã có thể ...", "I felt happy because ... — Tôi cảm thấy vui vì ...", "It was a useful experience for me. — Đó là một trải nghiệm hữu ích đối với tôi."], "cue": ["What you learnt", "How you learnt it", "What the result was", "How you felt about learning something new"], "outline": [["Introduction", "phần mở đầu", "Giới thiệu việc học nấu ăn"], ["What", "nội dung học", "Học cách nấu cơm chiên"], ["How", "cách học", "Mẹ hướng dẫn, quan sát và thực hành"], ["Result", "kết quả", "Sau vài tuần có thể tự nấu"], ["Feeling", "cảm xúc", "Vui vẻ, tự hào, tự tin"], ["Conclusion", "phần kết", "Học kỹ năng mới rất hữu ích"]], "linkers": "Two years ago · At that time · First · Then · After that · At first · After a few weeks · Finally"}];
+const NOTES={"grammar": [["S + be + adjective", "cấu trúc câu", "My hometown is peaceful. – Quê tôi yên bình."], ["S + have/has + noun", "cấu trúc câu", "My hometown has many beautiful beaches. – Quê tôi có nhiều bãi biển đẹp."], ["S + usually + V", "cấu trúc câu", "I usually visit my grandparents. – Tôi thường thăm ông bà."], ["S + V2/ed + ...", "cấu trúc câu", "I visited Da Lat last summer. – Tôi đã thăm Đà Lạt vào mùa hè năm ngoái."], ["S + would like to + V", "cấu trúc câu", "I would like to visit Da Lat again. – Tôi muốn đến Đà Lạt lần nữa."]], "linkers": [["and", "conjunction", "và – bổ sung ý"], ["but", "conjunction", "nhưng – đưa ra ý đối lập"], ["because", "conjunction", "bởi vì – giải thích lý do"], ["also", "adverb", "ngoài ra – bổ sung thông tin"], ["for example", "linking phrase", "ví dụ – đưa ra ví dụ"], ["first", "adverb", "đầu tiên – bắt đầu kể"], ["then", "adverb", "sau đó – kể sự việc tiếp theo"], ["finally", "adverb", "cuối cùng – kết thúc chuỗi sự việc"]]};
+
+const $=(s,r=document)=>r.querySelector(s);
+const el=(tag,attrs={},...kids)=>{const e=document.createElement(tag);for(const[k,v]of Object.entries(attrs)){if(k.startsWith('on'))e[k]=v;else if(v!==false&&v!=null)e.setAttribute(k,v)}e.append(...kids.filter(x=>x!=null));return e};
+const load=k=>{try{return localStorage.getItem('spk-'+k)||''}catch(e){return ''}};
+const save=(k,v)=>{try{localStorage.setItem('spk-'+k,v)}catch(e){}};
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const norm=s=>s.toLowerCase().replace(/[’‘]/g,"'").replace(/\s+/g,' ').trim();
+const plain=s=>s.replace(/[\[\]]/g,'');
+
+function speak(text){
+  if(!('speechSynthesis'in window)){alert('Trình duyệt này không hỗ trợ đọc.');return}
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(text);u.lang='en-GB';u.rate=.85;speechSynthesis.speak(u);
+}
+const listen=(t,label='🔊 Nghe')=>el('button',{type:'button',onclick:()=>speak(t)},label);
+
+/* Bài 1: nối từ với nghĩa */
+function matching(q){
+  const all=q.groups.flatMap(g=>g.words);
+  const box=el('div');
+  function build(){
+    const pick=[];
+    for(const w of shuffle(all)){ if(!pick.some(p=>p[2]===w[2]||p[0]===w[0]))pick.push(w); if(pick.length===6)break; }
+    const opts=shuffle(pick.map(p=>p[2]));
+    const grid=el('div',{class:'match'}),sels=[];
+    pick.forEach(w=>{
+      const s=el('select',{'aria-label':'Nghĩa của '+w[0]},el('option',{value:''},'– chọn nghĩa –'),...opts.map(o=>el('option',{value:o},o)));
+      s.onchange=()=>s.className='';
+      sels.push([s,w[2]]);grid.append(el('b',{},w[0]),s);
+    });
+    const score=el('span',{class:'score','aria-live':'polite'});
+    box.replaceChildren(grid,el('div',{class:'row'},
+      el('button',{type:'button',class:'primary',onclick:()=>{let n=0;sels.forEach(([s,a])=>{const ok=s.value===a;n+=ok;s.className=ok?'ok':'bad'});score.textContent=`Đúng ${n}/${sels.length}`;save(q.id+'-s1',`${n}/${sels.length}`)}},'Kiểm tra'),
+      el('button',{type:'button',onclick:build},'Làm bộ từ khác'),score));
+  }
+  build();return box;
+}
+
+/* Bài 2: điền vào chỗ trống */
+function cloze(q){
+  const inputs=[],answers=[];
+  const body=el('div');
+  q.samples.forEach(([label,text])=>{
+    if(!text.includes('['))return;
+    if(label)body.append(el('b',{},label));
+    const p=el('p',{class:'text'});
+    text.split(/\[(.*?)\]/).forEach((part,i)=>{
+      if(i%2===0){p.append(part);return}
+      const n=inputs.length,key=q.id+'-b'+n;
+      const inp=el('input',{class:'blank',placeholder:`(${n+1})`,autocomplete:'off',autocapitalize:'off',spellcheck:'false','aria-label':'Chỗ trống '+(n+1)});
+      inp.value=load(key);inp.oninput=()=>{inp.className='blank';save(key,inp.value)};
+      inputs.push(inp);answers.push(part);p.append(inp);
+    });
+    body.append(p);
+  });
+  const score=el('span',{class:'score','aria-live':'polite'});
+  return el('div',{},
+    el('div',{class:'bank'},...shuffle(answers).map(a=>el('span',{},a))),body,
+    el('div',{class:'row'},
+      el('button',{type:'button',class:'primary',onclick:()=>{let n=0;inputs.forEach((i,k)=>{const ok=norm(i.value)===norm(answers[k]);n+=ok;i.className='blank '+(ok?'ok':'bad')});score.textContent=`Đúng ${n}/${inputs.length}`;if(!load(q.id+'-peek'))save(q.id+'-s2',`${n}/${inputs.length}`)}},'Kiểm tra'),
+      el('button',{type:'button',onclick:()=>{save(q.id+'-peek','1');inputs.forEach((i,k)=>{i.value=answers[k];i.className='blank ok';save(q.id+'-b'+k,i.value)});score.textContent=''}},'Xem đáp án'),
+      el('button',{type:'button',onclick:()=>{inputs.forEach((i,k)=>{i.value='';i.className='blank';save(q.id+'-b'+k,'')});score.textContent=''}},'Làm lại'),
+      score));
+}
+
+const table=rows=>el('table',{},el('tbody',{},...rows.map(r=>el('tr',{},el('td',{},el('b',{},r[0]),el('small',{},r[1])),el('td',{},r[2])))));
+const fold=(title,...kids)=>el('details',{},el('summary',{},title),...kids);
+
+function hints(q){
+  return [
+    fold('📘 Từ vựng và cụm từ',...q.groups.flatMap(g=>[g.title?el('h3',{},g.title):null,table(g.words)])),
+    fold('🧩 Khung câu gợi ý',el('ul',{},...q.frames.map(f=>el('li',{},f)))),
+    q.outline?fold('🗺️ Dàn ý bài nói',table(q.outline.map(r=>[r[0],r[1],r[2]])),el('p',{},el('b',{},'Từ nối nên dùng: '),q.linkers)):null,
+    fold('⭐ Câu trả lời mẫu (hãy tự trả lời trước)',...q.samples.flatMap(([label,t])=>[
+      label?el('h3',{},label):null,el('div',{class:'sample'},plain(t)),el('div',{class:'row'},listen(plain(t),'🔊 Nghe bài mẫu'))]))
+  ];
+}
+
+/* Luyện viết và ghi âm (không bắt buộc) */
+let recorder=null;
+const recordings={};
+function practice(q){
+  const ta=el('textarea',{placeholder:'Viết câu trả lời của em bằng tiếng Anh...','aria-label':'Bài viết của em'});
+  ta.value=load(q.id+'-text');
+  const count=el('span');
+  const upd=()=>{const n=ta.value.trim().split(/\s+/).filter(Boolean).length;count.textContent=n+' từ'};
+  ta.oninput=()=>{save(q.id+'-text',ta.value);upd()};upd();
+  const copy=el('button',{type:'button',onclick:async()=>{
+    if(!ta.value.trim())return;
+    try{await navigator.clipboard.writeText(q.en+'\n\n'+ta.value);copy.textContent='✓ Đã sao chép'}
+    catch(e){ta.select();copy.textContent='Hãy nhấn giữ để sao chép'}
+    setTimeout(()=>copy.textContent='📋 Sao chép bài viết',2000)}},'📋 Sao chép bài viết');
+
+  const status=el('span',{'aria-live':'polite'}),out=el('div');
+  const rec=el('button',{type:'button'},'🎙️ Bắt đầu ghi âm');
+  const show=()=>{const r=recordings[q.id];if(!r)return;
+    out.replaceChildren(el('audio',{controls:'',src:r.url}),el('a',{class:'dl',href:r.url,download:`${q.id}-speaking.${r.ext}`},'⬇️ Tải bản ghi âm'))};
+  rec.onclick=async()=>{
+    if(recorder){recorder.stop();return}
+    if(!navigator.mediaDevices||!window.MediaRecorder){status.textContent='Không ghi âm được. Hãy mở trang bằng Chrome hoặc Safari.';return}
+    let stream;
+    rec.disabled=true;
+    try{stream=await navigator.mediaDevices.getUserMedia({audio:true})}
+    catch(e){status.textContent='Chưa dùng được micro. Hãy cho phép quyền micro.';rec.disabled=false;return}
+    rec.disabled=false;
+    if(!rec.isConnected){stream.getTracks().forEach(t=>t.stop());return}
+    speechSynthesis?.cancel();
+    const chunks=[],r=new MediaRecorder(stream);recorder=r;
+    let sec=0;const timer=setInterval(()=>{status.textContent=`● Đang ghi ${++sec} giây`;if(sec>=180&&r.state==='recording')r.stop()},1000);
+    status.textContent='● Đang ghi';rec.textContent='⏹️ Dừng ghi âm';
+    r.ondataavailable=e=>chunks.push(e.data);
+    r.onstop=()=>{clearInterval(timer);stream.getTracks().forEach(t=>t.stop());recorder=null;
+      const type=r.mimeType||'audio/webm';
+      if(recordings[q.id])URL.revokeObjectURL(recordings[q.id].url);
+      const blob=new Blob(chunks,{type});
+      recordings[q.id]={blob,url:URL.createObjectURL(blob),ext:type.includes('mp4')?'m4a':type.includes('ogg')?'ogg':'webm'};
+      rec.textContent='🎙️ Ghi âm lại';status.textContent='Đã ghi xong';show()};
+    r.start();
+  };
+  show();
+  return el('div',{},
+    el('h3',{},'✍️ Em luyện tập (không bắt buộc)'),ta,
+    el('div',{class:'row'},copy,count),
+    el('div',{class:'row'},rec,status),out,
+    el('p',{class:'vi'},'Ghi âm tối đa 3 phút. Bản ghi âm sẽ mất khi đóng trang, nên hãy nộp bài trước khi đóng.'),
+    submitBox(q,ta));
+}
+
+/* Nộp bài về Google Sheet */
+const toBase64=blob=>new Promise((ok,fail)=>{const f=new FileReader();f.onload=()=>ok(f.result.split(',')[1]);f.onerror=fail;f.readAsDataURL(blob)});
+function submitBox(q,ta){
+  const field=(key,label)=>{const i=el('input',{placeholder:label,'aria-label':label,maxlength:'60'});i.value=load(key);i.oninput=()=>save(key,i.value);return i};
+  const name=field('name','Họ và tên'),cls=field('class','Lớp');
+  const msg=el('p',{'aria-live':'polite'});
+  const btn=el('button',{type:'button',class:'primary'},'📤 Nộp bài');
+  btn.onclick=async()=>{
+    const say=t=>msg.textContent=t;
+    if(!SHEET_URL)return say('Trang chưa được kết nối với Google Sheet. Em hãy báo thầy/cô.');
+    if(recorder)return say('Em hãy dừng ghi âm trước khi nộp.');
+    if(!name.value.trim()){name.focus();return say('Em hãy nhập họ và tên.')}
+    const rec=recordings[q.id],s1=load(q.id+'-s1'),s2=load(q.id+'-s2');
+    if(!ta.value.trim()&&!rec&&!s1&&!s2)return say('Em chưa làm gì ở câu này.');
+    btn.disabled=true;say('Đang nộp bài, em đừng đóng trang...');
+    try{
+      const body={name:name.value,className:cls.value,question:(q.part===1?'Part 1 - ':'Part 2 - ')+q.en,text:ta.value,score1:s1,score2:s2};
+      if(rec){body.audio=await toBase64(rec.blob);body.mime=rec.blob.type;body.ext=rec.ext}
+      /* text/plain để trình duyệt không chặn yêu cầu gửi sang Google */
+      const res=await fetch(SHEET_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(body)});
+      const out=await res.json();
+      if(!out.ok)throw new Error(out.error);
+      say('✅ Đã nộp bài câu này!');
+    }catch(e){say('❌ Chưa nộp được. Em kiểm tra mạng rồi bấm lại. Nếu vẫn lỗi, hãy báo thầy/cô.')}
+    btn.disabled=false;
+  };
+  return el('div',{},el('h3',{},'📤 Nộp bài cho thầy/cô'),el('div',{class:'row'},name,cls,btn),msg);
+}
+
+function notesPage(){
+  return el('div',{class:'card'},el('h2',{},'Sổ tay ôn tập'),
+    el('h3',{},'Cách làm bài'),el('ul',{},...[
+      'Part 1: trả lời khoảng 2–3 câu, không chỉ nói Yes/No.',
+      'Part 2: nói theo thứ tự các gợi ý trong cue card, có mở đầu và kết thúc.',
+      'Kể chuyện đã xảy ra bằng thì quá khứ đơn (Past Simple).',
+      'Học từ theo cụm, ví dụ: feel relaxed (cảm thấy thư giãn).',
+      'Thay thông tin trong bài mẫu bằng trải nghiệm thật của em.'].map(t=>el('li',{},t))),
+    el('h3',{},'Cấu trúc ngữ pháp cần nhớ'),table(NOTES.grammar),
+    el('h3',{},'Từ nối quan trọng'),table(NOTES.linkers));
+}
+
+let current=0;
+const pages=[...DATA.map((q,i)=>q.part===1?'Câu '+(i+1):'Part 2 · '+(i-6)),'📒 Sổ tay'];
+function render(i){
+  if(recorder)recorder.stop();
+  speechSynthesis?.cancel();
+  current=i;save('page',i);
+  $('#nav').replaceChildren(...pages.map((p,k)=>el('button',{type:'button',class:k===i?'active':'',onclick:()=>{render(k);scrollTo(0,0)}},p)));
+  $('#nav .active').scrollIntoView({block:'nearest',inline:'nearest'});
+  const q=DATA[i],app=$('#app');
+  const card=q?el('div',{class:'card'},
+    el('div',{class:'tag'},`Part ${q.part} · ${q.topic}`),el('h2',{},q.en),el('p',{class:'vi'},q.vi),
+    listen(q.cue?q.en+'. You should say: '+q.cue.join(', '):q.en,'🔊 Nghe câu hỏi'),
+    q.cue?el('div',{},el('p',{},'You should say:'),el('ul',{},...q.cue.map(c=>el('li',{},c)))):null,
+    el('h3',{},'Bài 1. Chọn nghĩa đúng'),matching(q),
+    el('h3',{},'Bài 2. Điền từ vào chỗ trống'),cloze(q),
+    el('h3',{},'💡 Gợi ý trả lời'),...hints(q),
+    practice(q)):notesPage();
+  const go=(k,t)=>el('button',{type:'button',onclick:()=>{render(k);scrollTo(0,0)},...(k<0||k>=pages.length?{disabled:''}:{})},t);
+  app.replaceChildren(card,el('div',{class:'pager'},go(i-1,'← Trước'),go(i+1,'Tiếp →')));
+}
+render(Math.min(Number(load('page'))||0,pages.length-1));
+</script>
+</body>
+</html>
